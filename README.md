@@ -1,10 +1,14 @@
 # UniVPN 多连接
 
-构建后，双击 **UniVPN 多连接.exe**。程序适用于 Windows x64，使用系统自带的 .NET Framework。它是单文件启动包，系统服务和网卡会保留在 Windows 中。
+## 直接下载
+
+在 [Releases](https://github.com/qianlingfeng1/univpn/releases/latest) 的 **Assets** 中下载 [UniVPN-Multi-Windows-x64.exe](https://github.com/qianlingfeng1/univpn/releases/latest/download/UniVPN-Multi-Windows-x64.exe)。只需这个 EXE，不用下载源码或预装原版 UniVPN。下载需要登录有本仓库访问权限的 GitHub 账号。
+
+程序适用于 Windows x64，使用系统自带的 .NET Framework。请将 EXE 放在本机可写的固定目录中，保留文件名并双击启动。首次启动需要管理员确认，服务和网卡会保留在 Windows 中。具体步骤见下方「换电脑」。
 
 ## 从源码构建
 
-仓库只包含项目源码、构建脚本和说明。连接配置、日志、原厂二进制文件及打包后的 EXE 均不随仓库分发。
+只有自行构建才需要以下环境。Git 版本历史只保存源码、构建脚本和说明，编译好的 EXE 单独发布在 Releases。发布包不包含个人连接配置或日志。
 
 1. 在 Windows x64 上准备 UniVPN 10781.3.564.0729 原版文件，默认位置为 `C:\Program Files (x86)\UniVPN`。构建脚本会核对相应版本的文件哈希。
 2. 准备 Python 3.12 和 .NET Framework 编译器。可使用 `python -m pip install pefile capstone` 安装 Python 依赖。

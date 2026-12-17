@@ -1,0 +1,29 @@
+# Deny by default. Only reviewed project sources and documentation are tracked.
+*
+!/.gitignore
+!/README.md
+!/src/
+!/src/build.py
+!/src/link_panels.py
+!/src/native.py
+!/src/package.py
+!/src/ui_map.py
+!/src/Portable.cs
+!/src/Prepare.cs
+!/src/Status.ps1
+!/src/TapDevice.cs
+!/src/ui/
+!/src/ui/Front.cs
+!/src/ui/Tray.cs
+!/src/ui/TrayTest.cs
+
+# Never stage local settings, generated files or distribution packages.
+/config/
+/src/build/
+*.local.*
+*.log
+*.ini
+*.exe
+*.dll
+*.zip
+__pycache__/
